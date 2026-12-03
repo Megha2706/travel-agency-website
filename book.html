@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Now - WanderWorld</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.webp" alt="WanderWorld Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="book.html" class="active">Book Now</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="book-hero">
+    <div class="hero-text">
+      <h1>Plan Your Trip</h1>
+      <p>Fill out the form to book your next adventure!</p>
+    </div>
+  </section>
+
+  <section class="booking-section">
+    <form class="booking-form">
+      <h2>Booking Form</h2>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <select required>
+        <option value="">Select Destination</option>
+        <option>Bali</option>
+        <option>Dubai</option>
+        <option>Paris</option>
+        <option>London</option>
+        <option>Japan</option>
+        <option>Maldives</option>
+        <option>China</option>
+      </select>
+      <input type="date" required>
+      <input type="number" placeholder="Number of Guests" required>
+      <button type="submit">Book Now</button>
+    </form>
+
+    <div class="price-table">
+      <h2>Pricing Overview</h2>
+      <table>
+        <tr>
+          <th>Destination</th>
+          <th>Starting Price</th>
+        </tr>
+        <tr><td>Bali</td><td>₹25,000</td></tr>
+        <tr><td>Dubai</td><td>₹35,000</td></tr>
+        <tr><td>Paris</td><td>₹50,000</td></tr>
+        <tr><td>London</td><td>₹45,000</td></tr>
+        <tr><td>Japan</td><td>₹55,000</td></tr>
+        <tr><td>Maldives</td><td>₹30,000</td></tr>
+        <tr><td>China</td><td>₹40,000</td></tr>
+      </table>
+    </div>
+  </section>
+
+</body>
+</html>
